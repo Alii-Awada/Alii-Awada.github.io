@@ -1172,7 +1172,8 @@
                 </div>
                 <div class="skill-card reveal">
                     <h3><span class="ico">⚙</span> Backend &amp; web</h3>
-                    <div class="tags"><span class="tag core">Django</span><span class="tag">REST APIs</span><span
+                    <div class="tags"><span class="tag core">Django</span><span class="tag core">FastAPI</span><span
+                            class="tag">REST APIs</span><span
                             class="tag">PostgreSQL</span><span class="tag">React</span><span
                             class="tag">Streamlit</span><span class="tag">Gradio</span><span class="tag">OOP</span><span
                             class="tag">Design patterns</span></div>
@@ -1187,7 +1188,9 @@
                 </div>
                 <div class="skill-card reveal">
                     <h3><span class="ico">✓</span> Responsible AI</h3>
-                    <div class="tags"><span class="tag core">Human-in-the-loop</span><span class="tag">AI output
+                    <div class="tags"><span class="tag core">LLM red teaming</span><span class="tag core">OWASP LLM
+                            Top 10</span><span class="tag">MITRE ATLAS</span><span class="tag">Human-in-the-loop</span><span
+                            class="tag">AI output
                             validation</span><span class="tag">Privacy &amp; security</span><span class="tag">AI
                             ethics</span></div>
                 </div>
@@ -1202,6 +1205,26 @@
                 <h2>Selected projects</h2><span class="rule"></span>
             </div>
             <div class="projects">
+
+                <article class="project reveal">
+                    <div class="p-top">
+                        <span class="p-label">// LLM security · red teaming</span>
+                        <div class="p-links"><a href="https://github.com/Alii-Awada/LLM-Security-Platform"
+                                target="_blank" rel="noopener">code ↗</a><span class="p-note">independent project</span>
+                        </div>
+                    </div>
+                    <h3>LLM Security Red Team Platform</h3>
+                    <p>Automated adversarial testing for chatbots, RAG systems and tool-using agents: <b>53 attack
+                            cases</b> across prompt injection, jailbreaks, data leakage, RAG poisoning and tool abuse,
+                        mapped to the <b>OWASP Top 10 for LLMs and MITRE ATLAS</b>. Canary tokens detect successful
+                        attacks, an optional attacker LLM adapts payloads, and every scan produces a graded
+                        HTML/Markdown/JSON report.</p>
+                    <div class="flow">target → <b>attack library</b> → detectors · judge → <b>risk grade A–F</b> →
+                        report</div>
+                    <div class="tags"><span class="tag core">Python</span><span class="tag core">FastAPI</span><span
+                            class="tag">Ollama · OpenAI · Claude</span><span class="tag">RBAC</span><span
+                            class="tag">CI gating</span></div>
+                </article>
 
                 <article class="project reveal">
                     <div class="p-top">
@@ -1335,6 +1358,20 @@
                 <div>
                     <div class="col-title reveal">Experience</div>
                     <div class="timeline">
+                        <div class="tl-item reveal">
+                            <div class="tl-date">Dec 2026</div>
+                            <h3>LLM Security Red Team Platform</h3>
+                            <div class="tl-org">Independent Project · Sole developer</div>
+                            <ul>
+                                <li>Built an automated red-teaming tool for LLM apps, RAG systems and agents with 53
+                                    attack cases mapped to the OWASP Top 10 for LLMs and MITRE ATLAS.</li>
+                                <li>Detected successful attacks with canary tokens, sandboxed tool stubs and an
+                                    optional LLM judge; added an adaptive attacker LLM and a 0–100 risk score.</li>
+                                <li>Shipped a CLI with CI gating plus a FastAPI dashboard with API-key RBAC, rate
+                                    limiting and audit logging; works with Ollama, OpenAI-compatible APIs, Claude and
+                                    HTTP targets.</li>
+                            </ul>
+                        </div>
                         <!--- <div class="tl-item reveal">
                             <div class="tl-date">Mar 2026 — Present</div>
                             <h3>AI Security Automation Engineer</h3>
@@ -1475,7 +1512,7 @@
             ["t-obs", "Observation: 1 strong match → Ali Awada"],
             ["t-thought", "Thought: Verify hands-on experience."],
             ["t-action", "Action: inspect_portfolio('Ali Awada')"],
-            ["t-obs", "Observation: local RAG screener ✓  HAR transformer ✓  Claude + MCP ✓  Django ✓"],
+            ["t-obs", "Observation: LLM red-team platform ✓  local RAG screener ✓  HAR transformer ✓"],
             ["t-action", "Action: check_availability()"],
             ["t-obs", "Observation: status=open_to_work, start=immediately"],
             ["t-final", "Final Answer: Schedule an interview → scroll to #contact"]
